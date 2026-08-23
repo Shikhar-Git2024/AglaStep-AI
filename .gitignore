@@ -1,0 +1,40 @@
+# Node dependencies
+node_modules/
+dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python virtual environment & cache
+venv/
+.venv/
+pycache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Storage and uploads
+uploads/
+storage/
+
+# AI datasets and models gitkeep enforcement
+ai-service/datasets/raw/*
+ai-service/models/*
+!ai-service/datasets/raw/.gitkeep
+!ai-service/models/.gitkeep
+
+# IDE & OS settings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
