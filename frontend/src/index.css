@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-ivory: #FFF9F0;
+  --color-ivory-surface: #FFFFFF;
+  --color-navy: #18324B;
+  --color-navy-dark: #0F1E2E;
+  --color-teal: #168C83;
+  --color-teal-hover: #12736B;
+  --color-teal-light: #E6F4F2;
+  --color-gold: #F2C14E;
+  --border-light: rgba(24, 50, 75, 0.12);
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-ivory);
+  color: var(--color-navy);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+code, pre {
+  font-family: 'JetBrains Mono', monospace;
+}
